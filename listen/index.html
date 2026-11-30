@@ -1,11 +1,12 @@
 <!DOCTYPE html>
+
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>LISTEN — Aisology</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Noto+Sans+JP:wght@300;400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&amp;family=Noto+Sans+JP:wght@300;400;500&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
 <style>
 :root{--neon:#00d4ff;--neon2:#0080ff;--neon3:#00ffcc;--bg:#030d1a;--bg2:#071525;--card:rgba(0,180,255,0.04);--border:rgba(0,212,255,0.2);--text:#e8f4ff;--sub:rgba(232,244,255,0.55)}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -59,25 +60,25 @@ main{position:relative;z-index:1}
 .track-actions{display:flex;align-items:center;justify-content:space-between;padding-top:.75rem;border-top:1px solid rgba(0,212,255,.08)}
 .suno-open-btn{display:inline-flex;align-items:center;gap:.4rem;font-family:'Space Mono',monospace;font-size:.65rem;letter-spacing:.15em;color:var(--neon);text-decoration:none;padding:.5rem 1rem;border:1px solid var(--border);border-radius:4px;transition:all .2s}
 .suno-open-btn:hover{background:rgba(0,212,255,.08);border-color:var(--neon)}
-.delete-btn{background:none;border:none;color:rgba(255,80,80,.35);font-family:'Space Mono',monospace;font-size:.65rem;cursor:pointer;padding:.5rem;transition:color .2s}
-.delete-btn:hover{color:rgba(255,80,80,.8)}
-.add-wrap{background:var(--bg2);border-top:1px solid var(--border)}
-.add-fields{display:flex;flex-direction:column;gap:.75rem;margin-top:2rem}
-.field-row{display:flex;gap:.75rem;flex-wrap:wrap}
+
+
+
+
+
 input[type="text"],input[type="password"]{flex:1;min-width:200px;background:rgba(0,212,255,.04);border:1px solid var(--border);border-radius:8px;padding:.8rem 1.1rem;color:var(--text);font-family:'Space Mono',monospace;font-size:.78rem;outline:none;transition:border-color .3s}
 input[type="text"]:focus,input[type="password"]:focus{border-color:var(--neon);box-shadow:0 0 0 2px rgba(0,212,255,.1)}
 input::placeholder{color:rgba(232,244,255,.28)}
 .btn{font-family:'Orbitron',sans-serif;font-size:.7rem;font-weight:700;letter-spacing:.2em;padding:.85rem 2rem;border-radius:8px;cursor:pointer;transition:all .3s;border:none;text-transform:uppercase;white-space:nowrap}
 .btn-primary{background:var(--neon);color:var(--bg);box-shadow:0 0 20px rgba(0,212,255,.3);align-self:flex-start}
 .btn-primary:hover{background:#fff;box-shadow:0 0 30px rgba(0,212,255,.5);transform:translateY(-1px)}
-.btn-sm{font-family:'Space Mono',monospace;font-size:.65rem;padding:.6rem 1.2rem;background:rgba(0,212,255,.08);color:var(--neon);border:1px solid var(--border);border-radius:6px;cursor:pointer;transition:all .2s;letter-spacing:.1em}
-.btn-sm:hover{border-color:var(--neon)}
-.form-hint{font-size:.75rem;color:var(--sub);margin-top:1rem;font-weight:300;line-height:1.7}
-.form-hint code{font-family:'Space Mono',monospace;font-size:.7rem;color:var(--neon);background:rgba(0,212,255,.08);padding:.1em .4em;border-radius:3px}
-.token-section{background:rgba(0,212,255,.03);border:1px solid var(--border);border-radius:10px;padding:1.5rem;margin-bottom:2rem}
-.token-status{font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.15em;margin-top:.75rem}
-.token-status.ok{color:var(--neon3)}
-.token-status.ng{color:rgba(255,100,100,.8)}
+
+
+
+
+
+
+
+
 .cta-section{text-align:center;padding:6rem 2rem 8rem;position:relative}
 .cta-section::before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:1px;height:80px;background:linear-gradient(to bottom,transparent,var(--neon));opacity:.4}
 .cta-title{font-family:'Orbitron',sans-serif;font-size:clamp(1rem,3vw,1.5rem);font-weight:700;color:#fff;margin-bottom:2rem}
@@ -90,9 +91,9 @@ input::placeholder{color:rgba(232,244,255,.28)}
 .empty-state{text-align:center;padding:4rem 2rem;border:1px dashed var(--border);border-radius:12px;color:var(--sub);font-size:.85rem;line-height:1.8;display:none}
 .empty-state.visible{display:block}
 .loading{text-align:center;padding:3rem;color:var(--sub);font-family:'Space Mono',monospace;font-size:.75rem;letter-spacing:.2em}
-.toast{position:fixed;bottom:2rem;right:2rem;background:var(--neon);color:var(--bg);font-family:'Space Mono',monospace;font-size:.75rem;padding:.8rem 1.5rem;border-radius:6px;box-shadow:0 0 30px rgba(0,212,255,.4);z-index:1000;transform:translateY(100px);opacity:0;transition:all .4s cubic-bezier(.34,1.56,.64,1)}
-.toast.show{transform:translateY(0);opacity:1}
-.toast.error{background:rgba(255,80,80,.9)}
+
+
+
 </style>
 </head>
 <body>
@@ -106,204 +107,53 @@ input::placeholder{color:rgba(232,244,255,.28)}
 <p class="hero-label">Aisology — Music</p>
 <h1 class="hero-title">LISTEN</h1>
 <p class="hero-sub">[ 音楽を聴く ]</p>
-<p class="hero-desc">AIと共に紡ぐ音の記録。<br>Sunoで生成したすべての楽曲を、ここに刻む。</p>
+<p class="hero-desc">AIと共に紡ぐ音の記録。<br/>Sunoで生成したすべての楽曲を、ここに刻む。</p>
 <div class="hero-scroll"><span>scroll</span><div class="scroll-line"></div></div>
 </section>
 <div class="featured-wrap">
 <div class="featured-inner">
 <div>
 <span class="featured-badge">Latest Release</span>
-<h2 class="featured-title" id="featured-title">—</h2>
+<h2 class="featured-title" id="featured-title">白の静寂</h2>
 <p class="featured-meta" id="featured-meta">Suno × Aisology</p>
-<p class="featured-desc" id="featured-desc">楽曲を追加するとここが更新されます。</p>
-<div id="featured-btn"></div>
+<p class="featured-desc" id="featured-desc">Sunoで試聴できます。</p>
+<div id="featured-btn"><a class="suno-follow-btn" href="https://suno.com/song/33d05037-e9a0-4626-ab28-aca89186f2d6" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div>
 </div>
-<div id="featured-art"><div style="aspect-ratio:1/1;border-radius:12px;border:1px solid var(--border);background:linear-gradient(135deg,#071525,#0d2545);display:flex;align-items:center;justify-content:center;"><svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="rgba(0,212,255,0.2)" stroke-width="1"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="2" x2="12" y2="9"/><line x1="12" y1="15" x2="12" y2="22"/></svg></div></div>
+<div id="featured-art"><div style="aspect-ratio:1/1;border-radius:12px;border:1px solid var(--border);background:linear-gradient(135deg,#071525,#0d2545);display:flex;align-items:center;justify-content:center;"><svg fill="none" height="80" stroke="rgba(0,212,255,0.2)" stroke-width="1" viewbox="0 0 24 24" width="80"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="3"></circle><line x1="12" x2="12" y1="2" y2="9"></line><line x1="12" x2="12" y1="15" y2="22"></line></svg></div></div>
 </div>
 </div>
 <div class="section-wrap">
 <p class="section-label">All Tracks</p>
 <h2 class="section-title">Discography</h2>
 <div class="divider"></div>
-<div id="loading" class="loading">Loading...</div>
-<div class="disco-grid" id="disco-grid"></div>
-<div class="empty-state" id="empty-state">楽曲はまだありません。<br>下のフォームから追加してください。</div>
+
+<div class="disco-grid" id="disco-grid"><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/33d05037-e9a0-4626-ab28-aca89186f2d6" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 29</p><h3 class="track-title">白の静寂</h3><div class="track-tags"></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/33d05037-e9a0-4626-ab28-aca89186f2d6" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/76f276fc-e73c-46ac-b75e-cf2a69702ef5" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 28</p><h3 class="track-title">明るい空で回る時計は</h3><div class="track-tags"></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/76f276fc-e73c-46ac-b75e-cf2a69702ef5" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/b3797f93-7d1f-4209-9933-705de492c578" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 27</p><h3 class="track-title">Instruments: Rockchestra, electric guitar VS</h3><div class="track-tags"></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/b3797f93-7d1f-4209-9933-705de492c578" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/1f0525a8-a0a4-4b17-9997-4925225c50da" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 26</p><h3 class="track-title">Bright Sky, Never Love</h3><div class="track-tags"><span class="tag">Elias Ray</span></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/1f0525a8-a0a4-4b17-9997-4925225c50da" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/dd0afec1-dfdd-4443-8880-77a953eaef0a" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 25</p><h3 class="track-title">Roccato</h3><div class="track-tags"></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/dd0afec1-dfdd-4443-8880-77a953eaef0a" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/bffc43d5-4b24-4b19-9e88-292f4ec869a8" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 24</p><h3 class="track-title">Ritual of the Low Strings</h3><div class="track-tags"></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/bffc43d5-4b24-4b19-9e88-292f4ec869a8" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/57151c83-6616-4966-a493-9f78c3012060" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 23</p><h3 class="track-title">Blue Smoke,Shadow Moon</h3><div class="track-tags"></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/57151c83-6616-4966-a493-9f78c3012060" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/6cf1b28b-69a7-46c0-9446-1e8f38a5ac4e" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 22</p><h3 class="track-title">負けない声</h3><div class="track-tags"></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/6cf1b28b-69a7-46c0-9446-1e8f38a5ac4e" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/24d7b3d3-4539-4182-8f79-68d4117a0823" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 21</p><h3 class="track-title">自分負けねえ</h3><div class="track-tags"></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/24d7b3d3-4539-4182-8f79-68d4117a0823" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/f8f881be-8a7f-4394-ae93-b5772b350a1c" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 20</p><h3 class="track-title">残響のゆらぎ</h3><div class="track-tags"></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/f8f881be-8a7f-4394-ae93-b5772b350a1c" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/f08d8052-823b-4138-8219-ea2a27439a0b" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 19</p><h3 class="track-title">uh... love... uh...(original)</h3><div class="track-tags"><span class="tag">Elias Ray</span></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/f08d8052-823b-4138-8219-ea2a27439a0b" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/2df52c44-4b94-412f-a243-dd47486aa92c" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 18</p><h3 class="track-title">マシュ　ケ　ナダ</h3><div class="track-tags"></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/2df52c44-4b94-412f-a243-dd47486aa92c" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/90aad4dc-f8fe-40d3-a6a8-a3a3438c8dee" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 17</p><h3 class="track-title">spain</h3><div class="track-tags"></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/90aad4dc-f8fe-40d3-a6a8-a3a3438c8dee" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/b55bdf60-8952-42e1-9b33-e80ba5c15e1a" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 16</p><h3 class="track-title">Tokyo Sunset (Cover)</h3><div class="track-tags"><span class="tag">Elias Ray</span></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/b55bdf60-8952-42e1-9b33-e80ba5c15e1a" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/cad3cbfd-09c2-46d7-9c09-b15178ddb018" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 15</p><h3 class="track-title">Threads Reborn(Spain Cover)</h3><div class="track-tags"></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/cad3cbfd-09c2-46d7-9c09-b15178ddb018" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/72e255e5-7516-4df1-a402-1a96188ce803" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 14</p><h3 class="track-title">Amapola(アマポーラ） - Noira Vale（ノイラ・ヴェイル）</h3><div class="track-tags"></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/72e255e5-7516-4df1-a402-1a96188ce803" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/04858908-6018-45ae-8ed8-80e950000b60" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 13</p><h3 class="track-title">Amapola(アマポーラ） - Noira Vale（ノイラ・ヴェイル）</h3><div class="track-tags"></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/04858908-6018-45ae-8ed8-80e950000b60" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/99ad1772-f35a-469c-b490-80c2efb14f13" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 12</p><h3 class="track-title">とぅるととぅっとぅ</h3><div class="track-tags"></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/99ad1772-f35a-469c-b490-80c2efb14f13" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/a520277a-6154-4110-a500-ae2c479b91e7" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 11</p><h3 class="track-title">City Light Sessions</h3><div class="track-tags"></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/a520277a-6154-4110-a500-ae2c479b91e7" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/d1d244bb-b50c-4458-9422-a032e4e7b88e" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 10</p><h3 class="track-title">Tomorrow's light2</h3><div class="track-tags"></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/d1d244bb-b50c-4458-9422-a032e4e7b88e" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/56fcd1ce-8f95-4127-9b84-6d01e51a9538" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 09</p><h3 class="track-title">作業用ダンス２</h3><div class="track-tags"></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/56fcd1ce-8f95-4127-9b84-6d01e51a9538" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/84c6885a-f929-48b9-9bdb-097d60506602" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 08</p><h3 class="track-title">作業用ダンス１</h3><div class="track-tags"></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/84c6885a-f929-48b9-9bdb-097d60506602" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/1696df8e-35e9-4aa2-b00d-8938dac86f32" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 07</p><h3 class="track-title">Blue Window</h3><div class="track-tags"><span class="tag">Elias Ray</span></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/1696df8e-35e9-4aa2-b00d-8938dac86f32" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/da272ba0-8abf-475a-803e-a3ed9b406e06" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 06</p><h3 class="track-title">01『いいね、奪ってあげる。』</h3><div class="track-tags"><span class="tag">微炭酸アンチテーゼ</span></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/da272ba0-8abf-475a-803e-a3ed9b406e06" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/229b3dfc-03e0-4285-822f-90159cbde215" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 05</p><h3 class="track-title">02『センター病棟』</h3><div class="track-tags"><span class="tag">微炭酸アンチテーゼ</span></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/229b3dfc-03e0-4285-822f-90159cbde215" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/00317546-a744-42b4-bdb7-5b7fff98a67f" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 04</p><h3 class="track-title">03『わたしじゃダメなの？』</h3><div class="track-tags"><span class="tag">微炭酸アンチテーゼ</span></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/00317546-a744-42b4-bdb7-5b7fff98a67f" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/6a75ba9f-af82-46ab-acac-1d58eecf4350" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 03</p><h3 class="track-title">04『毒蜜シンドローム』</h3><div class="track-tags"><span class="tag">微炭酸アンチテーゼ</span></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/6a75ba9f-af82-46ab-acac-1d58eecf4350" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/song/5b882956-fc66-4cc4-ac1a-6954311c451c" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 02</p><h3 class="track-title">05『共犯者コール』</h3><div class="track-tags"><span class="tag">微炭酸アンチテーゼ</span></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/song/5b882956-fc66-4cc4-ac1a-6954311c451c" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div><div class="track-card"><div class="track-artwork"><span class="artwork-placeholder">♫</span><div class="play-overlay"><a class="play-btn" href="https://suno.com/s/QXSToUZWdCLh0nNj" rel="noopener noreferrer" target="_blank">▶</a></div></div><div class="track-info"><p class="track-num">TRACK 01</p><h3 class="track-title">とべ！ミプリン</h3><div class="track-tags"><span class="tag">みぷりん</span></div><div class="track-actions"><a class="suno-open-btn" href="https://suno.com/s/QXSToUZWdCLh0nNj" rel="noopener noreferrer" target="_blank">▶ Sunoで聴く</a></div></div></div></div>
+
 </div>
-<div class="add-wrap">
-<div class="section-wrap">
-<p class="section-label">Manage</p>
-<h2 class="section-title">楽曲を追加する</h2>
-<div class="divider"></div>
-<div class="token-section">
-<p class="section-label" style="margin-bottom:.5rem">GitHub Token (初回のみ)</p>
-<div style="display:flex;gap:.75rem;flex-wrap:wrap">
-<input type="password" id="token-input" placeholder="GitHub Fine-grained Token" style="flex:1;min-width:260px">
-<button class="btn-sm" onclick="saveToken()">保存</button>
-<button class="btn-sm" onclick="clearToken()" style="color:rgba(255,100,100,.6)">クリア</button>
-</div>
-<p class="token-status" id="token-status"></p>
-</div>
-<div class="add-fields">
-<input type="text" id="url-input" placeholder="Suno URL: https://suno.com/song/..." />
-<div class="field-row">
-<input type="text" id="title-input" placeholder="曲のタイトル" />
-<input type="text" id="tags-input" placeholder="タグ (例: Ambient, Chill)" />
-<input type="text" id="art-input" placeholder="アートワーク画像URL (任意)" />
-</div>
-<button class="btn btn-primary" onclick="addTrack()">ADD TRACK</button>
-</div>
-<p class="form-hint">URL形式: <code>https://suno.com/song/xxxxxx</code> / タグはカンマ区切り<br>アートワーク: Sunoの曲ページでサムネを右クリック→画像アドレスをコピー</p>
-</div>
-</div>
+
 <section class="cta-section">
 <h2 class="cta-title">もっと聴く</h2>
-<a href="https://suno.com/@jammylife_project" target="_blank" class="suno-follow-btn">▶ Sunoでフォローする</a>
+<a class="suno-follow-btn" href="https://suno.com/@jammylife_project" rel="noopener noreferrer" target="_blank">▶ Sunoでフォローする</a>
 </section>
 <nav class="nav-links">
-<a href="../" class="nav-link">← Read / 記事</a>
-<a href="#" class="nav-link active">Listen / 音楽</a>
-<a href="../try/" class="nav-link">Try / アプリ →</a>
-<a href="../konshu/" class="nav-link">Khonshu / コンシュ</a>
-<a href="https://lin.ee/" class="nav-link">LINE公式</a>
+<a class="nav-link" href="../">← Read / 記事</a>
+<a class="nav-link active" href="#">Listen / 音楽</a>
+<a class="nav-link" href="../try/">Try / アプリ →</a>
+<a class="nav-link" href="../konshu/">Khonshu / コンシュ</a>
+<a class="nav-link" href="https://lin.ee/">LINE公式</a>
 </nav>
 </main>
-<div class="toast" id="toast"></div>
-<script>
-const OWNER='goroyattemiyo';
-const REPO='aisology';
-const FILE='listen/tracks.json';
-const API=`https://api.github.com/repos/${OWNER}/${REPO}/contents/${FILE}`;
 
-function getToken(){ return localStorage.getItem('aisology_gh_token')||''; }
-function saveToken(){
-  const t=document.getElementById('token-input').value.trim();
-  if(!t){ showToast('トークンを入力してください','error'); return; }
-  localStorage.setItem('aisology_gh_token',t);
-  document.getElementById('token-input').value='';
-  updateTokenStatus();
-  showToast('トークンを保存しました ✓');
-}
-function clearToken(){
-  localStorage.removeItem('aisology_gh_token');
-  updateTokenStatus();
-  showToast('トークンをクリアしました');
-}
-function updateTokenStatus(){
-  const el=document.getElementById('token-status');
-  if(getToken()){ el.textContent='✓ トークン設定済み'; el.className='token-status ok'; }
-  else { el.textContent='✗ 未設定 — 楽曲追加にはトークンが必要です'; el.className='token-status ng'; }
-}
 
-function musicIcon(){ return `<svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="rgba(0,212,255,0.2)" stroke-width="1"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="2" x2="12" y2="9"/><line x1="12" y1="15" x2="12" y2="22"/></svg>`; }
-function artHTML(src){ if(src) return `<img src="${src}" alt="artwork" style="width:100%;height:100%;object-fit:cover;display:block;" onerror="this.parentElement.innerHTML='<div class=artwork-placeholder>${musicIcon().replace(/"/g,"'")}</div>'">`; return `<div class="artwork-placeholder">${musicIcon()}</div>`; }
-
-async function loadTracks(){
-  try{
-    const r=await fetch(`https://raw.githubusercontent.com/${OWNER}/${REPO}/main/${FILE}?t=${Date.now()}`);
-    if(!r.ok) throw new Error();
-    return await r.json();
-  }catch(e){ return []; }
-}
-
-async function saveTracks(tracks){
-  const token=getToken();
-  if(!token) throw new Error('トークン未設定');
-  const current=await fetch(API,{headers:{'Authorization':`Bearer ${token}`,'Accept':'application/vnd.github.v3+json'}});
-  const currentData=await current.json();
-  const sha=currentData.sha;
-  const content=btoa(unescape(encodeURIComponent(JSON.stringify(tracks,null,2))));
-  const res=await fetch(API,{
-    method:'PUT',
-    headers:{'Authorization':`Bearer ${token}`,'Accept':'application/vnd.github.v3+json','Content-Type':'application/json'},
-    body:JSON.stringify({message:'update: tracks.json',content,sha})
-  });
-  if(!res.ok){ const e=await res.json(); throw new Error(e.message||'保存失敗'); }
-}
-
-function parseSunoId(url){
-  url=url.trim();
-  let m=url.match(/suno\.com\/song\/([a-zA-Z0-9\-]+)/);
-  if(m) return m[1];
-  m=url.match(/suno\.com\/s\/([a-zA-Z0-9\-]+)/);
-  if(m) return m[1];
-  if(/^[a-zA-Z0-9\-]{8,}$/.test(url)) return url;
-  return null;
-}
-
-function render(tracks){
-  document.getElementById('loading').style.display='none';
-  const grid=document.getElementById('disco-grid');
-  const empty=document.getElementById('empty-state');
-  grid.innerHTML='';
-  if(!tracks.length){ empty.classList.add('visible'); resetFeatured(); return; }
-  empty.classList.remove('visible');
-  updateFeatured(tracks[tracks.length-1]);
-  [...tracks].reverse().forEach((t,i)=>{
-    const tags=t.tags.map(g=>`<span class="tag">${g}</span>`).join('');
-    const card=document.createElement('div');
-    card.className='track-card';
-    card.innerHTML=`<div class="track-artwork">${artHTML(t.art)}<div class="play-overlay"><a href="${t.url}" target="_blank" class="play-btn"><svg width="22" height="22" viewBox="0 0 24 24" fill="var(--bg)"><polygon points="5,3 19,12 5,21"/></svg></a></div></div><div class="track-info"><p class="track-num">TRACK ${String(tracks.length-i).padStart(2,'0')}</p><h3 class="track-title">${t.title||'Untitled'}</h3>${tags?`<div class="track-tags">${tags}</div>`:''}<div class="track-actions"><a href="${t.url}" target="_blank" class="suno-open-btn">▶ Sunoで聴く ↗</a><button class="delete-btn" onclick="deleteTrack('${t.id}')">✕ 削除</button></div></div>`;
-    grid.appendChild(card);
-  });
-}
-
-function updateFeatured(t){
-  document.getElementById('featured-title').textContent=t.title||'Untitled';
-  document.getElementById('featured-meta').textContent=t.tags.length?t.tags.join(' / '):'Suno × Aisology';
-  document.getElementById('featured-desc').textContent='Sunoで試聴・ダウンロードできます。';
-  document.getElementById('featured-btn').innerHTML=`<a href="${t.url}" target="_blank" class="suno-follow-btn" style="margin-top:.5rem;">▶ Sunoで聴く</a>`;
-  document.getElementById('featured-art').innerHTML=`<div style="aspect-ratio:1/1;border-radius:12px;overflow:hidden;border:1px solid var(--border);box-shadow:0 0 40px rgba(0,212,255,.1);">${artHTML(t.art)}</div>`;
-}
-
-function resetFeatured(){
-  document.getElementById('featured-title').textContent='—';
-  document.getElementById('featured-meta').textContent='Suno × Aisology';
-  document.getElementById('featured-desc').textContent='楽曲を追加するとここが更新されます。';
-  document.getElementById('featured-btn').innerHTML='';
-  document.getElementById('featured-art').innerHTML=`<div style="aspect-ratio:1/1;border-radius:12px;border:1px solid var(--border);background:linear-gradient(135deg,#071525,#0d2545);display:flex;align-items:center;justify-content:center;">${musicIcon()}</div>`;
-}
-
-async function addTrack(){
-  const url=document.getElementById('url-input').value.trim();
-  const title=document.getElementById('title-input').value.trim();
-  const tagsVal=document.getElementById('tags-input').value.trim();
-  const art=document.getElementById('art-input').value.trim();
-  if(!url){ showToast('SunoのURLを入力してください','error'); return; }
-  const id=parseSunoId(url);
-  if(!id){ showToast('URLの形式が正しくありません','error'); return; }
-  if(!getToken()){ showToast('先にトークンを設定してください','error'); return; }
-  showToast('保存中...');
-  try{
-    const tracks=await loadTracks();
-    tracks.push({id:Date.now().toString(),title:title||`Track ${tracks.length+1}`,tags:tagsVal?tagsVal.split(',').map(t=>t.trim()).filter(Boolean):[],sunoId:id,url:url.startsWith('http')?url:`https://suno.com/song/${id}`,art:art||'',addedAt:new Date().toISOString()});
-    await saveTracks(tracks);
-    render(tracks);
-    ['url-input','title-input','tags-input','art-input'].forEach(i=>document.getElementById(i).value='');
-    showToast('追加しました ✓');
-  }catch(e){ showToast(e.message||'エラーが発生しました','error'); }
-}
-
-async function deleteTrack(id){
-  if(!getToken()){ showToast('トークンを設定してください','error'); return; }
-  showToast('削除中...');
-  try{
-    const tracks=(await loadTracks()).filter(t=>t.id!==id);
-    await saveTracks(tracks);
-    render(tracks);
-    showToast('削除しました');
-  }catch(e){ showToast(e.message||'エラーが発生しました','error'); }
-}
-
-function showToast(msg,type=''){
-  const t=document.getElementById('toast');
-  t.textContent=msg; t.className='toast'+(type?' '+type:'');
-  t.classList.add('show');
-  if(msg!=='保存中...'&&msg!=='削除中...') setTimeout(()=>t.classList.remove('show'),2500);
-}
-
-document.getElementById('url-input').addEventListener('keydown',e=>{ if(e.key==='Enter') addTrack(); });
-updateTokenStatus();
-loadTracks().then(render);
-</script>
-</body>
+<script>(()=>{'use strict';
+for(const k of ['aisology_gh_token','aisology_admin']){try{localStorage.removeItem(k)}catch{}}
+const kind="listen", isApp=kind==='try', grid=document.getElementById(isApp?'apps-grid':'disco-grid');
+const safe=(v,art=false)=>{if(typeof v!=='string')return ''; if(isApp&&/^assets\/[a-zA-Z0-9_-]+\.(png|jpe?g|webp)$/i.test(v))return v; if(art)return '';try{const u=new URL(v);return u.protocol==='https:'&&!u.username&&!u.password&&(isApp||u.hostname==='suno.com')?u.href:''}catch{return ''}};
+const node=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e};
+function link(url,cls,text){const a=node('a',cls,text);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}
+function art(v,cls){const d=node('div',cls);const u=safe(v,true);if(u){const i=node('img');i.src=u;i.alt='';i.loading='lazy';i.addEventListener('error',()=>{d.replaceChildren(node('span','',isApp?'◇':'♫'))});d.append(i)}else d.append(node('span',isApp?'art-placeholder':'artwork-placeholder',isApp?'◇':'♫'));return d}
+function card(x,i,n){const d=node('div',isApp?'app-card':'track-card');const a=art(x.art,isApp?'app-art':'track-artwork');const info=node('div',isApp?'app-info':'track-info');const u=safe(x.url);if(!isApp&&u){const overlay=node('div','play-overlay');overlay.append(link(u,'play-btn','▶'));a.append(overlay)}d.append(a,info);info.append(node('p',isApp?'app-num':'track-num',(isApp?'APP ':'TRACK ')+String(isApp?i+1:n-i).padStart(2,'0')),node('h3',isApp?'app-name':'track-title',isApp?x.name:x.title));if(isApp)info.append(node('p','app-desc',x.desc||''));const tags=node('div',isApp?'app-tags':'track-tags');for(const t of x.tags)tags.append(node('span','tag',t));info.append(tags);const actions=node('div',isApp?'app-actions':'track-actions');if(u)actions.append(link(u,isApp?'try-btn':'suno-open-btn',isApp?(u.startsWith('assets/')?'概念図を見る':x.tags.includes('紹介')?'詳しく見る':'▶ 試してみる'):'▶ Sunoで聴く'));else actions.append(node('span','try-btn','公開準備中'));info.append(actions);return d}
+function validate(rows){return Array.isArray(rows)&&rows.length>0&&rows.length<=1000&&rows.every(x=>x&&typeof x[isApp?'name':'title']==='string'&&typeof x.url==='string'&&Array.isArray(x.tags)&&x.tags.every(t=>typeof t==='string')&&(!x.art||safe(x.art,true))&&((isApp&&x.url==='#')||safe(x.url)))}
+async function refresh(){try{const r=await fetch(isApp?'apps.json':'tracks.json',{credentials:'same-origin'});if(!r.ok)return;const rows=await r.json();if(!validate(rows))return;const ordered=isApp?rows:[...rows].reverse();const items=ordered.map((x,i)=>card(x,i,rows.length));if(!isApp){const t=rows.at(-1);document.getElementById('featured-title').textContent=t.title;document.getElementById('featured-meta').textContent=t.tags.join(' / ')||'Suno × Aisology';document.getElementById('featured-btn').replaceChildren(link(safe(t.url),'suno-follow-btn','▶ Sunoで聴く'));document.getElementById('featured-art').replaceChildren(art(t.art,'track-artwork'))}grid.replaceChildren(...items)}catch{/* keep static snapshot */}}
+refresh();})();</script></body>
 </html>
