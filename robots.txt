@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://goroyattemiyo.github.io/aisology/sitemap.xml
