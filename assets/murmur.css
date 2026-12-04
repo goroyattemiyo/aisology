@@ -1,0 +1,6 @@
+.konshu-murmur{margin-block:1.25rem;padding:1rem 1.125rem;border:1px solid #827451;border-radius:.85rem;background:var(--surface,#fbf6e8);color:inherit}
+.konshu-murmur h2{margin:0 0 .45rem;font-size:clamp(1.05rem,3.5vw,1.25rem)}
+.konshu-murmur p{margin:.45rem 0;line-height:1.65;overflow-wrap:anywhere}
+.konshu-murmur button{min-block-size:44px;max-inline-size:100%;padding:.35rem .75rem;font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:.45rem;cursor:pointer}
+.konshu-murmur button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.konshu-murmur[hidden],.konshu-murmur [hidden]{display:none!important}
