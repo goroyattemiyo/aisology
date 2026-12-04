@@ -52,7 +52,7 @@ if (form) {
       const query = new URLSearchParams();
       if (kind) query.set('kind', kind);
       for (const key of fields) if (form.elements[key].value) query.set(key, form.elements[key].value);
-      history.replaceState(null, '', location.pathname + (query.size ? '?' + query : ''));
+      history.replaceState(history.state, '', location.pathname + (query.size ? '?' + query : ''));
     }
   }
   form.addEventListener('submit', event => {event.preventDefault(); render(true);});
