@@ -16,7 +16,6 @@
 .legacy-konshu-section .fail-badge {position:absolute;top:8px;left:8px;background:#8b2832;color:white;padding:4px 8px;border-radius:4px}
 .legacy-konshu-section .link-grid {display:flex;gap:12px;flex-wrap:wrap}
 .legacy-konshu-section .link-btn {padding:8px 12px;border:1px solid var(--line);border-radius:8px;display:inline-flex;align-items:center;min-height:44px}
-.legacy-konshu-section .link-grid {display:flex;gap:12px;flex-wrap:wrap}
 .legacy-konshu-section .gallery-original figure {margin:0;min-width:0}
 .legacy-konshu-section .gallery-original img {width:100%;aspect-ratio:1;object-fit:contain;height:auto}
 .gallery-controls {display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
