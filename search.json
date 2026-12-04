@@ -1,1 +1,42 @@
-[{"category": "開発", "kind": "tips", "minutes": 1, "slug": "ui-feedback-screenshot", "summary": "修正したい場所と変更内容を画像と短い文章で伝える。", "title": "UIの直し方はスクショと注釈で伝える"}, {"category": "AI活用", "kind": "tips", "minutes": 1, "slug": "ask-for-critical-review", "summary": "良い点だけでなく、弱点と改善案を引き出す頼み方。", "title": "AIに「忖度せずレビューして」と頼んでみる"}, {"category": "AI活用", "kind": "tips", "minutes": 1, "slug": "start-a-new-chat-at-a-milestone", "summary": "作業の区切りで会話を整理し、必要な情報だけ引き継ぐ。", "title": "チャットが長くなったら、新規チャットに切り替える"}, {"category": "SNS・リサーチ", "kind": "tips", "minutes": 1, "slug": "verify-important-ai-research-claims", "summary": "重要な数字や公開する情報は、AIの報告だけで確定しない。", "title": "AIリサーチは「間違える前提」で裏取りする"}]
+[
+  {
+    "category": "開発",
+    "kind": "tips",
+    "minutes": 1,
+    "slug": "ui-feedback-screenshot",
+    "summary": "修正したい場所と変更内容を画像と短い文章で伝える。",
+    "title": "UIの直し方はスクショと注釈で伝える"
+  },
+  {
+    "category": "AI活用",
+    "kind": "tips",
+    "minutes": 1,
+    "slug": "ask-for-critical-review",
+    "summary": "良い点だけでなく、弱点と改善案を引き出す頼み方。",
+    "title": "AIに「忖度せずレビューして」と頼んでみる"
+  },
+  {
+    "category": "AI活用",
+    "kind": "tips",
+    "minutes": 1,
+    "slug": "start-a-new-chat-at-a-milestone",
+    "summary": "作業の区切りで会話を整理し、必要な情報だけ引き継ぐ。",
+    "title": "チャットが長くなったら、新規チャットに切り替える"
+  },
+  {
+    "category": "SNS・リサーチ",
+    "kind": "tips",
+    "minutes": 1,
+    "slug": "verify-important-ai-research-claims",
+    "summary": "重要な数字や公開する情報は、AIの報告だけで確定しない。",
+    "title": "AIリサーチは「間違える前提」で裏取りする"
+  },
+  {
+    "category": "開発",
+    "kind": "report",
+    "minutes": 3,
+    "slug": "konshu-games-splash",
+    "summary": "全ゲーム共通の起動演出を目指し、Museの試作、ChatGPTの演出案、制作者の音とロゴへのこだわりから、ゲーム用とサイト用の二つの表現にたどり着いた制作記録。",
+    "title": "KONSHU GAMESの起動スプラッシュができるまで"
+  }
+]
