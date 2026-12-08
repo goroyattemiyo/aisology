@@ -38,5 +38,69 @@
     "slug": "konshu-games-splash",
     "summary": "全ゲーム共通の起動演出を目指し、Museの試作、ChatGPTの演出案、制作者の音とロゴへのこだわりから、ゲーム用とサイト用の二つの表現にたどり着いた制作記録。",
     "title": "KONSHU GAMESの起動スプラッシュができるまで"
+  },
+  {
+    "category": "PC・ネットワーク",
+    "kind": "tips",
+    "minutes": 3,
+    "slug": "windows-clipboard-history",
+    "summary": "コピーし直すために前の画面へ戻る。そのひと手間を、Windowsのクリップボード履歴で減らしましょう。",
+    "title": "Windowsキー＋V：コピーしたものを、もう一度取り出す"
+  },
+  {
+    "category": "PC・ネットワーク",
+    "kind": "tips",
+    "minutes": 3,
+    "slug": "gmail-plus-address",
+    "summary": "メールアドレスを増やさずに、登録先ごとの目印を付ける方法です。",
+    "title": "Gmailの「＋」アドレスで登録先を見分ける"
+  },
+  {
+    "category": "AI活用",
+    "kind": "lesson",
+    "minutes": 3,
+    "slug": "ai-request-cost",
+    "summary": "失敗を減らすには、実装を頼む前に仕事の範囲と終わり方を決めておくことが大切です。",
+    "title": "AIへの頼み方を見直す：15倍のコスト差から学ぶ指示の型"
+  },
+  {
+    "category": "学習",
+    "kind": "lesson",
+    "minutes": 3,
+    "slug": "gemini-notebook-bookshelf",
+    "summary": "何から勉強したらよいか分からないときは、AIに勉強を教えてもらう前に、使う教材を整理してみましょう。",
+    "title": "NotebookLM（現Gemini Notebook）で作る「AI本棚」"
+  },
+  {
+    "category": "AI活用",
+    "kind": "lesson",
+    "minutes": 3,
+    "slug": "ai-team-roles",
+    "summary": "便利な方法ですが、最初の思い込みや前提が残っていると、見落とした問題をそのまま通してしまうこともあります。そこで、作る仕事とチェックする仕事を分けて考えます。",
+    "title": "AIチームを作る：書くAIとレビューするAIを分ける"
+  },
+  {
+    "category": "音楽",
+    "kind": "lesson",
+    "minutes": 3,
+    "slug": "suno-prompt-basics",
+    "summary": "音楽生成AIのSunoに「かっこいい曲を作って」と頼むだけでは、頭の中で想像していた音と違う曲が出ることがあります。曲のイメージを、相手に伝わる音楽の言葉に分けてみましょう。",
+    "title": "Sunoプロンプトの基本構成：雰囲気・テンポ・楽器の伝え方"
+  },
+  {
+    "category": "創作",
+    "kind": "lesson",
+    "minutes": 3,
+    "slug": "line-stickers-with-ai",
+    "summary": "AIでスタンプの絵を作ることと、LINEに提出できるセットを完成させることは別の作業です。",
+    "title": "AIでLINEスタンプ40個を作って申請する手順"
+  },
+  {
+    "category": "学習",
+    "kind": "lesson",
+    "minutes": 3,
+    "slug": "gemini-notebook-flashcards",
+    "summary": "Gemini Notebook（旧NotebookLM）で、読み込ませた資料を使って復習する方法を紹介します。",
+    "title": "NotebookLM（現Gemini Notebook）で資料からフラッシュカードとテストを作る"
   }
 ]
