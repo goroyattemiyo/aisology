@@ -24,7 +24,7 @@
   function canAuto(){return !r.matches&&!document.hidden&&!connection?.saveData&&!['slow-2g','2g','3g'].includes(connection?.effectiveType)&&!(connection?.downlink>0&&connection.downlink<3)&&performance.now()<2200;}
   async function start(intro){
     still('静止表示');if(r.matches||document.hidden)return;
-    const token=++seq;p.disabled=true;s.disabled=false;out.textContent='動きの素材を読み込み中';
+    const token=seq;p.disabled=true;s.disabled=false;out.textContent='動きの素材を読み込み中';
     try{await ready();}catch{if(token===seq)still('素材を読み込めませんでした。再生で再試行できます。');return;}
     if(token!==seq||r.matches||document.hidden)return;
     if(intro&&performance.now()>4800){still('静止表示：動きは手動で再生できます');return;}
