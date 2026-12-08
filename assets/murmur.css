@@ -1,6 +1,43 @@
+/* D-021: local components only; no global layout overrides. */
 .konshu-murmur{margin-block:1.25rem;padding:1rem 1.125rem;border:1px solid #827451;border-radius:.85rem;background:var(--surface,#fbf6e8);color:inherit}
 .konshu-murmur h2{margin:0 0 .45rem;font-size:clamp(1.05rem,3.5vw,1.25rem)}
 .konshu-murmur p{margin:.45rem 0;line-height:1.65;overflow-wrap:anywhere}
-.konshu-murmur button{min-block-size:44px;max-inline-size:100%;padding:.35rem .75rem;font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:.45rem;cursor:pointer}
-.konshu-murmur button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
-.konshu-murmur[hidden],.konshu-murmur [hidden]{display:none!important}
+.murmur-surface button,.murmur-surface summary,.murmur-surface a.murmur-action{min-height:44px;cursor:pointer;max-width:100%;font:inherit;overflow-wrap:anywhere}
+.murmur-surface button{padding:.35rem .75rem;border:1px solid currentColor;border-radius:.45rem;color:inherit;background:transparent}
+.murmur-surface :is(button,summary,a):focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.murmur-surface[hidden],.murmur-surface [hidden],.konshu-murmur[hidden]{display:none!important}
+.murmur-reading{min-width:0}.murmur-reading>.article{min-width:0}
+.murmur-rail{display:none}.murmur-mobile{margin:8px 0 16px;font-size:14px;line-height:1.5;color:#102b40}
+.murmur-mobile summary{list-style:none}.murmur-mobile summary::-webkit-details-marker{display:none}
+.murmur-row{display:flex;align-items:center;gap:8px;min-height:44px;min-width:0}.murmur-avatar{width:36px;height:36px;flex:0 0 36px;border-radius:50%;object-fit:cover;background:#04142c}
+.murmur-bubble{display:block;background:#d4f3f8;color:#102b40;border-radius:14px;padding:8px 12px;overflow-wrap:anywhere;white-space:pre-wrap;min-width:0;max-width:100%;line-height:1.5}
+.murmur-row .murmur-bubble{flex:1}.murmur-expand{font-size:12px;flex:0 0 auto}.murmur-mobile details[open] .murmur-expand{transform:rotate(180deg)}
+.murmur-controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:6px 0}.murmur-mobile .murmur-controls{padding-left:44px}
+.murmur-rail-inner{background:#041c3c;color:#f4fcfc;border:1px solid #477b97;border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px;min-width:0;min-height:430px}
+.murmur-rail h2{font-size:15px;color:#b4ecfc;margin:0}.murmur-rail-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.murmur-history{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}.murmur-actor{display:block;width:140px;height:210px;object-fit:contain;margin:auto auto 0;max-width:100%}
+.murmur-archive{max-width:740px;margin:24px auto 40px}.murmur-archive article{padding:12px 0;border-bottom:1px solid #a9b6bc}.murmur-archive article p{white-space:pre-wrap;overflow-wrap:anywhere}.murmur-archive nav a{min-height:44px;display:inline-flex;align-items:center}.murmur-archive [id]{scroll-margin-top:16px}
+@media(min-width:1200px){
+  .wrap.murmur-article-main{max-width:none;width:100%;padding-inline:24px}
+  .murmur-reading{display:grid;grid-template-columns:minmax(0,740px) 270px;gap:24px;justify-content:end;margin:0 auto;max-width:1270px;align-items:start}
+  .murmur-reading>.article{width:100%;margin-inline:0}
+  .murmur-rail{display:block;min-width:0;margin-top:24px;position:sticky;top:16px;align-self:start}
+  .murmur-rail-inner{max-height:calc(100vh - 32px);overflow:auto}
+  .murmur-mobile{display:none!important}
+}
+@media(min-width:1200px) and (max-height:640px){.murmur-rail{position:static}.murmur-rail-inner{max-height:none}}
+@media(prefers-reduced-motion:reduce){.murmur-surface *{animation:none!important;transition:none!important}}
+.murmur-status{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
+.murmur-surface picture{display:contents}
+.murmur-mobile .murmur-row .murmur-bubble{font-size:14px}
+.murmur-rail a.murmur-action{color:#b4ecfc}
+/* D-022 exact source line breaks. Labels identify the source, not the mascot. */
+.konshu-murmur [data-murmur-message]{white-space:pre-wrap}
+
+/* D-022 mobile comparison v0.3: one visual line until native summary is opened.
+   Preserve the complete single text node for accessibility and JS-free expansion. */
+@media(max-width:1199.98px){
+  .murmur-mobile details:not([open]) > summary .murmur-bubble{
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  }
+}
