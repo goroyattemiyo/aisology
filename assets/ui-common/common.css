@@ -101,3 +101,8 @@ body.aiso-error {background:var(--ui-deep);color:var(--ui-ink)}
 }
 .aiso-tip-figure {margin:1rem 0 1.25rem;max-inline-size:640px}
 .aiso-tip-figure img {display:block;inline-size:100%;block-size:auto;border-radius:12px}
+
+/* Catalog marks are decorative: the adjacent service name is the text label. */
+.catalog-heading .catalog-service-icon {flex:0 0 38px;inline-size:38px;block-size:38px;display:grid;place-items:center;background:#fff;border:1px solid #a2bac9;border-radius:9px;box-sizing:border-box}
+.catalog-heading .catalog-service-icon img {display:block;inline-size:28px;block-size:28px;object-fit:contain}
+.catalog-heading .catalog-service-initial {font-size:12px;font-weight:750;letter-spacing:.01em;background:#e8f5fa;color:#12475e}

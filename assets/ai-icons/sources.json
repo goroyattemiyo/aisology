@@ -1,0 +1,392 @@
+[
+  {
+    "id": "AI-01",
+    "name": "ChatGPT",
+    "page": "https://chatgpt.com",
+    "source": "https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/favicon-180x180.9e0103ce69.png",
+    "declared_on": "https://chatgpt.com/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-01.webp"
+  },
+  {
+    "id": "AI-02",
+    "name": "Claude",
+    "page": "https://claude.ai",
+    "badge": "same product family",
+    "asset_path": "assets/ai-icons/ai-34.webp",
+    "source": "https://claude.com/icon.png",
+    "declared_on": "https://claude.com/product/claude-code"
+  },
+  {
+    "id": "AI-03",
+    "name": "Gemini",
+    "page": "https://gemini.google.com",
+    "source": "https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png",
+    "declared_on": "https://gemini.google.com/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-03.webp"
+  },
+  {
+    "id": "AI-04",
+    "name": "Grok",
+    "page": "https://grok.com",
+    "source": "https://grok.com/images/apple-touch-icon.png",
+    "declared_on": "https://grok.com/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-04.webp"
+  },
+  {
+    "id": "AI-05",
+    "name": "Microsoft Copilot",
+    "page": "https://copilot.microsoft.com",
+    "source": "https://res.cdn.office.net/officehub/images/content/images/unauth-copilotcom/favicon-copilot-brand-refresh-23392c1f66.ico",
+    "declared_on": "https://copilot.com/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-05.webp"
+  },
+  {
+    "id": "AI-06",
+    "name": "Meta AI",
+    "page": "https://www.meta.ai",
+    "badge": "editorial initials, not official"
+  },
+  {
+    "id": "AI-07",
+    "name": "Muse",
+    "page": "https://muse.ai",
+    "badge": "editorial initials, not official"
+  },
+  {
+    "id": "AI-08",
+    "name": "DeepSeek",
+    "page": "https://chat.deepseek.com",
+    "badge": "editorial initials, not official"
+  },
+  {
+    "id": "AI-09",
+    "name": "Midjourney",
+    "page": "https://www.midjourney.com",
+    "badge": "editorial initials, not official"
+  },
+  {
+    "id": "AI-10",
+    "name": "ChatGPT Images（旧 DALL-E 3）",
+    "page": "https://chatgpt.com",
+    "source": "https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/favicon-180x180.9e0103ce69.png",
+    "declared_on": "https://chatgpt.com/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-10.webp"
+  },
+  {
+    "id": "AI-11",
+    "name": "Adobe Firefly",
+    "page": "https://firefly.adobe.com",
+    "source": "https://firefly.adobe.com/releases/064b6004adace53da71d2af4a7133888a9d6dcb3/assets/fi_touch_icon_152-xdBkzuuu.png",
+    "declared_on": "https://firefly.adobe.com/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-11.webp"
+  },
+  {
+    "id": "AI-12",
+    "name": "Canva AI",
+    "page": "https://www.canva.com",
+    "source": "https://static.canva.com/domain-assets/canva/static/images/apple-touch-120x120-1.png",
+    "declared_on": "https://www.canva.com/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-12.webp"
+  },
+  {
+    "id": "AI-13",
+    "name": "Stable Diffusion",
+    "page": "https://stability.ai",
+    "badge": "editorial initials, not official"
+  },
+  {
+    "id": "AI-14",
+    "name": "Ideogram",
+    "page": "https://ideogram.ai",
+    "source": "https://ideogram.ai/favicon.png?v=new-brand-20261020",
+    "declared_on": "https://ideogram.ai/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-14.webp"
+  },
+  {
+    "id": "AI-15",
+    "name": "Recraft",
+    "page": "https://www.recraft.ai",
+    "source": "https://www.recraft.ai/apps/apple-icon.png",
+    "declared_on": "https://www.recraft.ai/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-15.webp"
+  },
+  {
+    "id": "AI-16",
+    "name": "Runway",
+    "page": "https://runway.com",
+    "source": "https://runway.com/icon.png?icon.35ps9bmugbe1e.png",
+    "declared_on": "https://runway.com/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-16.webp"
+  },
+  {
+    "id": "AI-17",
+    "name": "Kling AI",
+    "page": "https://kling.ai",
+    "source": "https://s16-kling.klingai.com/kos/s101/nlav112918/kling-homepage-aio/logo-152x152.png",
+    "declared_on": "https://kling.ai/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-17.webp"
+  },
+  {
+    "id": "AI-18",
+    "name": "Hailuo AI",
+    "page": "https://hailuoai.video",
+    "source": "https://cdn.hailuoai.video/open-hailuo-video-web/public_assets/favicon.png",
+    "declared_on": "https://hailuoai.video/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-18.webp"
+  },
+  {
+    "id": "AI-19",
+    "name": "Jimeng AI",
+    "page": "https://dreamina.capcut.com",
+    "badge": "editorial initials, not official"
+  },
+  {
+    "id": "AI-20",
+    "name": "Pika",
+    "page": "https://pika.art",
+    "source": "https://pika.art/apple-icon.png?apple-icon.1pc-f1mhs57mu.png",
+    "declared_on": "https://pika.art/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-20.webp"
+  },
+  {
+    "id": "AI-21",
+    "name": "Sora",
+    "page": null,
+    "badge": "editorial initials, not official"
+  },
+  {
+    "id": "AI-22",
+    "name": "Google Flow（Veo）",
+    "page": "https://labs.google/flow",
+    "source": "https://www.gstatic.com/aitestkitchen/website/flow/favicon/flow_icon_192.png",
+    "declared_on": "https://flow.google.com/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-22.webp"
+  },
+  {
+    "id": "AI-23",
+    "name": "Luma Dream Machine",
+    "page": "https://lumalabs.ai",
+    "source": "https://lumalabs.ai/favicons/favicon-black.ico",
+    "declared_on": "https://lumalabs.ai/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-23.webp"
+  },
+  {
+    "id": "AI-24",
+    "name": "Suno",
+    "page": "https://suno.com",
+    "source": "https://cdn-o.suno.com/apple-touch-icon.png",
+    "declared_on": "https://suno.com/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-24.webp"
+  },
+  {
+    "id": "AI-25",
+    "name": "Udio",
+    "page": "https://www.udio.com",
+    "source": "https://www.udio.com/favicon.ico?favicon.2fjj5kpqr5_sf.ico",
+    "declared_on": "https://www.udio.com/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-25.webp"
+  },
+  {
+    "id": "AI-26",
+    "name": "AIVA",
+    "page": "https://www.aiva.ai",
+    "source": "https://www.aiva.ai/assets/img/favicon.ico",
+    "declared_on": "https://www.aiva.ai/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-26.webp"
+  },
+  {
+    "id": "AI-27",
+    "name": "Soundraw",
+    "page": "https://soundraw.io",
+    "source": "https://soundraw.io/assets/apple-touch-icon-4ffadde212293f472dc6fde485807f0a51992631e0f2d9169dfac04b84d5e98e.png",
+    "declared_on": "https://soundraw.io/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-27.webp"
+  },
+  {
+    "id": "AI-28",
+    "name": "ElevenLabs",
+    "page": null,
+    "badge": "editorial initials, not official"
+  },
+  {
+    "id": "AI-29",
+    "name": "VOICEVOX",
+    "page": "https://voicevox.hiroshiba.jp",
+    "source": "https://voicevox.hiroshiba.jp/apple-touch-icon.png",
+    "declared_on": "https://voicevox.hiroshiba.jp/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-29.webp"
+  },
+  {
+    "id": "AI-30",
+    "name": "CoeFont",
+    "page": "https://coefont.cloud",
+    "source": "https://coefont.cloud/favicon.ico?3dac7a5b98d665a9",
+    "declared_on": "https://coefont.cloud/en",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-30.webp"
+  },
+  {
+    "id": "AI-31",
+    "name": "Deepgram",
+    "page": "https://deepgram.com",
+    "source": "https://deepgram.com/apple-icon.png?apple-icon.3lzbh04bm-n0p.png",
+    "declared_on": "https://deepgram.com/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-31.webp"
+  },
+  {
+    "id": "AI-32",
+    "name": "Whisper",
+    "page": "https://github.com/openai/whisper",
+    "badge": "editorial initials, not official"
+  },
+  {
+    "id": "AI-33",
+    "name": "Manus",
+    "page": "https://manus.im",
+    "source": "https://manus.im/apple-icon.png?apple-icon.153es_5lvwth1.png",
+    "declared_on": "https://manus.im/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-33.webp"
+  },
+  {
+    "id": "AI-34",
+    "name": "Claude Code",
+    "page": "https://claude.com/product/claude-code",
+    "source": "https://claude.com/icon.png",
+    "declared_on": "https://claude.com/product/claude-code",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-34.webp"
+  },
+  {
+    "id": "AI-35",
+    "name": "Cursor",
+    "page": "https://www.cursor.com",
+    "source": "https://cursor.com/marketing-static/apple-touch-icon-light.png",
+    "declared_on": "https://cursor.com/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-35.webp"
+  },
+  {
+    "id": "AI-36",
+    "name": "Codex",
+    "page": "https://openai.com/codex",
+    "badge": "editorial initials, not official"
+  },
+  {
+    "id": "AI-37",
+    "name": "Devin",
+    "page": "https://devin.ai",
+    "source": "https://devin.ai/apple-icon.png",
+    "declared_on": "https://devin.ai/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-37.webp"
+  },
+  {
+    "id": "AI-38",
+    "name": "GitHub Copilot",
+    "page": "https://github.com/features/copilot",
+    "badge": "editorial initials, not official"
+  },
+  {
+    "id": "AI-39",
+    "name": "Devin Desktop（旧 Windsurf）",
+    "page": "https://windsurf.com",
+    "badge": "editorial initials, not official"
+  },
+  {
+    "id": "AI-40",
+    "name": "Perplexity AI",
+    "page": "https://www.perplexity.ai",
+    "badge": "editorial initials, not official"
+  },
+  {
+    "id": "AI-41",
+    "name": "Genspark",
+    "page": "https://www.genspark.ai",
+    "source": "https://www.genspark.ai/apple-touch-icon.png",
+    "declared_on": "https://www.genspark.ai/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-41.webp"
+  },
+  {
+    "id": "AI-42",
+    "name": "ChatGPT Deep Research",
+    "page": null,
+    "badge": "same product family",
+    "asset_path": "assets/ai-icons/ai-01.webp",
+    "source": "https://chatgpt.com/cdn/assets/startup-v2/optimized/assets/favicon-180x180.9e0103ce69.png",
+    "declared_on": "https://chatgpt.com/"
+  },
+  {
+    "id": "AI-43",
+    "name": "Gemini Notebook（旧 NotebookLM）",
+    "page": "https://notebooklm.google.com",
+    "source": "https://www.gstatic.com/tailwind/_/static/branding/v6/dark_mode/favicon/apple-touch-icon.png",
+    "declared_on": "https://notebook.google.com/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-43.webp"
+  },
+  {
+    "id": "AI-44",
+    "name": "Felo",
+    "page": "https://felo.ai",
+    "source": "https://felo.ai/icon-square.png",
+    "declared_on": "https://felo.ai/search",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-44.webp"
+  },
+  {
+    "id": "AI-45",
+    "name": "Notion AI",
+    "page": "https://notion.com/product/ai",
+    "source": "https://www.notion.com/front-static/logo-ios.png",
+    "declared_on": "https://www.notion.com/product/ai",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-45.webp"
+  },
+  {
+    "id": "AI-46",
+    "name": "Gamma",
+    "page": "https://gamma.app",
+    "badge": "editorial initials, not official"
+  },
+  {
+    "id": "AI-47",
+    "name": "Napkin AI",
+    "page": "https://www.napkin.ai",
+    "source": "https://www.napkin.ai/apple-touch-icon.png?v=2",
+    "declared_on": "https://www.napkin.ai/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-47.webp"
+  },
+  {
+    "id": "AI-48",
+    "name": "Notta",
+    "page": "https://notta.ai",
+    "source": "https://www.notta.ai/apple-touch-icon.png",
+    "declared_on": "https://www.notta.ai/en/",
+    "badge": "icon published on product site",
+    "asset_path": "assets/ai-icons/ai-48.webp"
+  }
+]
