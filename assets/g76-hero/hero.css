@@ -106,3 +106,25 @@ body[data-sm-page="top"] #main.wrap>:not(#g76-hero){margin-inline:var(--g76-cont
 
 /* Keep the approved composition ratio on wide screens, rather than cropping the moon and water. */
 @media(min-width:1281px){#g76-hero{min-height:48.4375vw}}
+
+/* Desktop: shade the copy, not the full left side of the artwork.
+   The feather follows the centered content gutter at any viewport width. */
+@media (min-width:701px){
+  #g76-hero .scene:after{background:none}
+  #g76-hero .hero-copy{isolation:isolate}
+  #g76-hero .hero-copy::before{
+    content:"";
+    position:absolute;
+    inset:-48px -56px;
+    z-index:-1;
+    pointer-events:none;
+    background:radial-gradient(ellipse farthest-side,rgba(4,20,44,.82) 45%,rgba(4,20,44,.62) 70%,transparent 100%);
+  }
+  @supports (mask-composite:intersect){
+    #g76-hero .hero-copy::before{
+      background:rgba(4,20,44,.78);
+      mask-image:linear-gradient(to right,transparent,#000 72px,#000 calc(100% - 72px),transparent),linear-gradient(to bottom,transparent,#000 72px,#000 calc(100% - 72px),transparent);
+      mask-composite:intersect;
+    }
+  }
+}
